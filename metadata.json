@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Vibe Explorer",
+  "description": "A futuristic universe explorer that translates your daily vibe into unique nebula visualizations using Gemini AI and hand gesture controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
